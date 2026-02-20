@@ -1,26 +1,138 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+  Tailwind v4 (CSS-first): define theme tokens here so utility
+  classes like `bg-background-light` and `bg-soft-lavender/30` work.
+*/
+@theme {
+  --color-background-light: #fdfaff;
+  --color-background-dark: #171121;
+  --color-foreground: #2d2438;
+
+  --color-primary: #7a30e8;
+  --color-soft-lavender: #e9d5ff;
+  --color-millennial-pink: #fbcfe8;
+
+  --color-primary-settings: #5142f0;
+  --color-primary-premium: #4913ec;
+  --color-primary-reverse: #8b5cf6;
+
+  --color-accent-pink: #f472b6;
+  --color-accent-lavender: #e9d5ff;
+  --color-secondary: #d8b4fe;
+  --color-surface-dark: #221a2e;
+  --color-neutral-muted: #3d344d;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+:root {
+  --background: var(--color-background-light);
+  --foreground: #2d2438;
+
+  --font-display: var(--font-spline-sans), sans-serif;
+  --font-inter: var(--font-inter), sans-serif;
+
+  --safe-top: env(safe-area-inset-top);
+  --safe-bottom: env(safe-area-inset-bottom);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #171121;
+    --foreground: #ffffff;
   }
+}
+
+/* Manual utility classes to ensure build passes if @utility fails */
+.glass-card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.border-primary {
+  border-color: var(--color-primary);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-display);
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes lince-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes lince-fade-in-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-in {
+  animation: lince-fade-in 520ms ease-out both;
+}
+
+.animate-fade-in-up {
+  animation: lince-fade-in-up 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-delay-100 {
+  animation-delay: 100ms;
+}
+
+.anim-delay-200 {
+  animation-delay: 200ms;
+}
+
+.anim-delay-300 {
+  animation-delay: 300ms;
 }

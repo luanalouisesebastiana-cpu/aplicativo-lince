@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="faceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d946ef;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="earGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e879f9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9333ea;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Orelhas (atrás do rosto) -->
+  <ellipse cx="55" cy="45" rx="18" ry="25" fill="url(#earGradient)" transform="rotate(-20 55 45)"/>
+  <ellipse cx="145" cy="45" rx="18" ry="25" fill="url(#earGradient)" transform="rotate(20 145 45)"/>
+  
+  <!-- Interior das orelhas -->
+  <ellipse cx="55" cy="48" rx="10" ry="15" fill="#f0abfc" transform="rotate(-20 55 48)"/>
+  <ellipse cx="145" cy="48" rx="10" ry="15" fill="#f0abfc" transform="rotate(20 145 48)"/>
+  
+  <!-- Rosto circular principal -->
+  <circle cx="100" cy="100" r="70" fill="url(#faceGradient)"/>
+  
+  <!-- Brilho no rosto (efeito 3D) -->
+  <ellipse cx="70" cy="75" rx="20" ry="15" fill="white" opacity="0.2"/>
+  
+  <!-- Olho esquerdo -->
+  <circle cx="75" cy="85" r="18" fill="white"/>
+  <circle cx="75" cy="85" r="12" fill="#7c3aed"/>
+  <circle cx="75" cy="85" r="6" fill="#4c1d95"/>
+  <circle cx="78" cy="82" r="4" fill="white" opacity="0.8"/>
+  
+  <!-- Olho direito -->
+  <circle cx="125" cy="85" r="18" fill="white"/>
+  <circle cx="125" cy="85" r="12" fill="#7c3aed"/>
+  <circle cx="125" cy="85" r="6" fill="#4c1d95"/>
+  <circle cx="128" cy="82" r="4" fill="white" opacity="0.8"/>
+  
+  <!-- Nariz -->
+  <ellipse cx="100" cy="115" rx="10" ry="7" fill="#4c1d95"/>
+  <ellipse cx="100" cy="113" rx="4" ry="2" fill="#f0abfc" opacity="0.5"/>
+  
+  <!-- Boca sorridente -->
+  <path d="M85 130 Q100 140 115 130" stroke="#4c1d95" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- Bigodes -->
+  <line x1="45" y1="115" x2="70" y2="118" stroke="white" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <line x1="45" y1="125" x2="70" y2="122" stroke="white" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <line x1="130" y1="118" x2="155" y2="115" stroke="white" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <line x1="130" y1="122" x2="155" y2="125" stroke="white" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  
+  <!-- Texto LINCE -->
+  <text x="100" y="165" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white" text-anchor="middle" letter-spacing="3">LINCE</text>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "provider": {
+    "opencode": {
+      "name": "OpenCode Zen",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://api.opencode.ai/v1"
+      },
+      "models": {
+        "kimi-k2.5": {
+          "name": "Kimi K2.5 via OpenCode Zen",
+          "capabilities": ["chat", "function-calling"]
+        }
+      }
+    }
+  },
+  "model": "opencode/kimi-k2.5"
+}
